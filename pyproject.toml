@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfdna-tf"
+version = "0.1.0"
+description = "Estimate ctDNA fraction (tumor purity) from cfDNA panel/WES using CNVkit + PureCN (+ optional MSAF check)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Dr B", email = "you@example.com"}]
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+cfdna-tf = "cfdna_tf.cli:main"
